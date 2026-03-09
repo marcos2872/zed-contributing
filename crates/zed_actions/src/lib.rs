@@ -72,6 +72,12 @@ actions!(
         OpenPerformanceProfiler,
         /// Opens the onboarding view.
         OpenOnboarding,
+        /// Syncs current settings to the configured Git repository.
+        SyncSettingsToGit,
+        /// Pulls and applies settings from the configured Git repository.
+        PullSettingsFromGit,
+        /// Set the GitHub Personal Access Token for Settings Sync
+        SetSettingsSyncToken,
     ]
 );
 
